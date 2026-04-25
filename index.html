@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ENCOSER Maritime Solutions — Soluciones integrales en buceo profesional, ciencias marinas, consultoría marítima y servicios offshore en Colombia." />
+  <meta name="theme-color" content="#0A1628" />
+  <meta property="og:title" content="ENCOSER Maritime Solutions" />
+  <meta property="og:description" content="Buceo profesional e industrial, ciencias marinas y servicios offshore." />
+  <meta property="og:type" content="website" />
+  <title>ENCOSER Maritime Solutions — Buceo profesional & servicios offshore</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A1628'/%3E%3Cpath d='M6 18 Q12 12 16 18 T26 18' stroke='%2300D4D9' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M6 22 Q12 16 16 22 T26 22' stroke='%2300D4D9' stroke-width='2' fill='none' stroke-linecap='round' opacity='0.6'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg viewBox="0 0 100 100" class="preloader__logo">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <circle cx="50" cy="50" r="45" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="283" stroke-dashoffset="283" class="preloader__ring"/>
+        <path d="M30 55 Q40 47 50 55 T70 55" stroke="var(--accent)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M30 62 Q40 54 50 62 T70 62" stroke="var(--accent)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+      </svg>
+      <span class="preloader__label">ENCOSER</span>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" aria-label="Inicio">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+        <path d="M4 18 Q10 12 16 18 T28 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M4 22 Q10 16 16 22 T28 22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+      </svg>
+      <span>
+        <strong>ENCOSER</strong>
+        <em>Maritime Solutions</em>
+      </span>
+    </a>
+
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#about">Nosotros</a>
+      <a href="#services">Servicios</a>
+      <a href="#partners">Aliados</a>
+      <a href="#credentials">Credenciales</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+
+    <div class="nav__actions">
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button class="lang-btn is-active" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="#contact" class="btn btn--ghost-light">
+        Hablemos
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M3 7H11M11 7L7 3M11 7L7 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__bg">
+      <div class="hero__caustics"></div>
+      <div class="hero__particles" id="particles"></div>
+      <div class="hero__beam hero__beam--1"></div>
+      <div class="hero__beam hero__beam--2"></div>
+      <div class="hero__beam hero__beam--3"></div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="dot"></span>
+        <span>Santa Marta · Cartagena · Colombia</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line">Soluciones</span>
+        <span class="hero__line"><em>marítimas</em></span>
+        <span class="hero__line">para operaciones</span>
+        <span class="hero__line hero__line--accent">de profundidad.</span>
+      </h1>
+
+      <p class="hero__lede">
+        Buceo profesional, instrumentación científica y servicios offshore para
+        proyectos donde no se permite la improvisación.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#services" class="btn btn--primary">
+          Ver servicios
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost">Solicitar cotización</a>
+      </div>
+
+      <div class="hero__meta">
+        <div class="hero__meta-item">
+          <strong>DIMAR</strong>
+          <span>Autorizada</span>
+        </div>
+        <div class="hero__meta-divider"></div>
+        <div class="hero__meta-item">
+          <strong>ISO</strong>
+          <span>Certificaciones internacionales</span>
+        </div>
+        <div class="hero__meta-divider"></div>
+        <div class="hero__meta-item">
+          <strong>24/7</strong>
+          <span>Operaciones offshore</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Desplazar abajo">
+      <span class="hero__scroll-line"></span>
+      <span>Descender</span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section__head">
+      <span class="section__tag">01 — Nosotros</span>
+      <h2 class="section__title">
+        Operamos donde la <em>tierra</em> termina<br />
+        y el <em>trabajo serio</em> comienza.
+      </h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__copy">
+        <p class="lead">
+          ENCOSER Maritime Solutions integra equipos, instrumentación, consultoría
+          y operaciones de buceo profesional para la industria marítima, fluvial
+          y offshore en Colombia y la región Caribe.
+        </p>
+        <p>
+          Nuestro equipo combina experiencia técnica certificada, equipamiento
+          de última generación y conocimiento local del Caribe colombiano para
+          ejecutar proyectos donde la seguridad, la trazabilidad y los plazos
+          no son negociables.
+        </p>
+
+        <ul class="about__bullets">
+          <li>
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Personal certificado bajo estándares internacionales
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Trazabilidad documental y cumplimiento normativo DIMAR
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Cobertura desde Santa Marta y Cartagena hacia toda la región
+          </li>
+        </ul>
+      </div>
+
+      <div class="about__visual" aria-hidden="true">
+        <div class="about__visual-card about__visual-card--1">
+          <div class="about__visual-pattern"></div>
+          <div class="about__visual-content">
+            <span class="big-num">+15</span>
+            <span class="big-label">años en el sector marítimo</span>
+          </div>
+        </div>
+        <div class="about__visual-card about__visual-card--2">
+          <div class="about__visual-content">
+            <span class="big-num">06</span>
+            <span class="big-label">líneas de servicio integradas</span>
+          </div>
+        </div>
+        <div class="about__visual-card about__visual-card--3">
+          <div class="about__visual-content">
+            <span class="big-num">100%</span>
+            <span class="big-label">operaciones bajo protocolo certificado</span>
+          </div>
+        </div>
+        <div class="about__visual-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section__head">
+      <span class="section__tag">02 — Servicios</span>
+      <h2 class="section__title">
+        Seis capacidades.<br />
+        Una operación <em>integrada.</em>
+      </h2>
+    </div>
+
+    <div class="services__grid">
+      <!-- Service 01 -->
+      <article class="service" data-num="01">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <circle cx="32" cy="22" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="32" cy="22" r="4" fill="currentColor" opacity="0.4"/>
+            <path d="M23 30 L18 42 L26 42 M41 30 L46 42 L38 42" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M22 48 Q32 53 42 48" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M20 54 Q32 59 44 54" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+          </svg>
+        </div>
+        <h3>Buceo profesional <br/>e industrial</h3>
+        <p>
+          Inspección, mantenimiento y soporte submarino en obras civiles,
+          puertos, plataformas y embarcaciones.
+        </p>
+        <ul class="service__tags">
+          <li>Inspección NDT</li>
+          <li>Mantenimiento</li>
+          <li>Soldadura húmeda</li>
+        </ul>
+      </article>
+
+      <!-- Service 02 -->
+      <article class="service" data-num="02">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <rect x="20" y="14" width="24" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="20" y1="22" x2="44" y2="22" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="20" y1="42" x2="44" y2="42" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="32" cy="32" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="32" y1="50" x2="32" y2="56" stroke="currentColor" stroke-width="2"/>
+            <line x1="26" y1="56" x2="38" y2="56" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <h3>Ciencias y tecnologías <br/>marinas</h3>
+        <p>
+          Instrumentación oceanográfica para observación, monitoreo y
+          estudio del medio marino y costero.
+        </p>
+        <ul class="service__tags">
+          <li>Sensores</li>
+          <li>Monitoreo</li>
+          <li>IoT marino</li>
+        </ul>
+      </article>
+
+      <!-- Service 03 -->
+      <article class="service" data-num="03">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <path d="M14 50 L32 14 L50 50 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="32" y1="14" x2="32" y2="50" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <circle cx="32" cy="32" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Consultoría y proyectos <br/>marítimos</h3>
+        <p>
+          Asesoría integral en oceanografía, ingeniería y cumplimiento
+          normativo para proyectos costeros y offshore.
+        </p>
+        <ul class="service__tags">
+          <li>Estudios</li>
+          <li>Permisos</li>
+          <li>Ingeniería</li>
+        </ul>
+      </article>
+
+      <!-- Service 04 -->
+      <article class="service" data-num="04">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <line x1="32" y1="10" x2="32" y2="54" stroke="currentColor" stroke-width="2"/>
+            <circle cx="32" cy="14" r="3" fill="currentColor"/>
+            <path d="M32 22 L46 30 L32 38 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M20 50 Q32 56 44 50" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="32" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+          </svg>
+        </div>
+        <h3>Señalización <br/>marítima</h3>
+        <p>
+          Ayudas a la navegación visuales y electrónicas para puertos,
+          canales y rutas seguras.
+        </p>
+        <ul class="service__tags">
+          <li>Boyas</li>
+          <li>Faros LED</li>
+          <li>AIS</li>
+        </ul>
+      </article>
+
+      <!-- Service 05 -->
+      <article class="service" data-num="05">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <path d="M14 38 L50 38 L46 50 L18 50 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="32" y1="14" x2="32" y2="38" stroke="currentColor" stroke-width="2"/>
+            <path d="M32 16 L42 32 L32 30 L22 32 Z" fill="currentColor" opacity="0.3" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="32" cy="14" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Equipos y suministros <br/>náuticos</h3>
+        <p>
+          Comercialización e integración de equipos, accesorios y sistemas
+          para operaciones marítimas seguras.
+        </p>
+        <ul class="service__tags">
+          <li>Comunicaciones</li>
+          <li>Seguridad</li>
+          <li>Cubierta</li>
+        </ul>
+      </article>
+
+      <!-- Service 06 -->
+      <article class="service" data-num="06">
+        <div class="service__icon">
+          <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+            <path d="M10 26 L32 16 L54 26 L32 36 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M20 32 V42 Q32 50 44 42 V32" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/>
+            <line x1="50" y1="26" x2="50" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="50" cy="42" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>Capacitación <br/>especializada</h3>
+        <p>
+          Formación en áreas técnicas del ámbito marítimo, con instructores
+          certificados y enfoque práctico.
+        </p>
+        <ul class="service__tags">
+          <li>Cursos</li>
+          <li>Certificaciones</li>
+          <li>In‑company</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PARTNERS ============ -->
+  <section class="partners" id="partners">
+    <div class="section__head">
+      <span class="section__tag">03 — Aliados</span>
+      <h2 class="section__title">
+        Tecnología <em>certificada</em><br />
+        bajo estándares WMO.
+      </h2>
+    </div>
+
+    <div class="partners__feature">
+      <div class="partners__copy">
+        <span class="partners__badge">Distribuidor oficial · Colombia & Caribe</span>
+        <h3 class="partners__name">BARANI Design <span>Technologies</span></h3>
+        <p>
+          Aliados oficiales de BARANI Design para Colombia y la región Caribe.
+          Suministramos estaciones meteorológicas IoT, sensores de precisión
+          y soluciones profesionales de monitoreo ambiental certificadas bajo
+          estándares de la <strong>Organización Meteorológica Mundial (WMO)</strong>,
+          disponibles para proyectos en Sudamérica, Centroamérica y el Caribe.
+        </p>
+        <div class="partners__cta">
+          <a href="#contact" class="btn btn--primary btn--small">
+            Consultar disponibilidad
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 7H11M11 7L7 3M11 7L7 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="partners__visual" aria-hidden="true">
+        <div class="weather-anim">
+          <svg viewBox="0 0 240 240">
+            <defs>
+              <linearGradient id="dish" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgba(0,212,217,0.4)"/>
+                <stop offset="100%" stop-color="rgba(0,212,217,0)"/>
+              </linearGradient>
+            </defs>
+            <!-- mast -->
+            <line x1="120" y1="220" x2="120" y2="80" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+            <rect x="116" y="220" width="8" height="6" fill="rgba(255,255,255,0.5)"/>
+            <!-- anemometer -->
+            <circle cx="120" cy="80" r="4" fill="var(--accent)"/>
+            <g class="anem">
+              <circle cx="120" cy="80" r="2" fill="var(--accent)"/>
+              <line x1="120" y1="80" x2="120" y2="50" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <circle cx="120" cy="50" r="6" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <line x1="120" y1="80" x2="148" y2="92" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <circle cx="148" cy="92" r="6" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <line x1="120" y1="80" x2="92" y2="92" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+              <circle cx="92" cy="92" r="6" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+            </g>
+            <!-- sensor pod -->
+            <rect x="100" y="120" width="40" height="22" rx="3" fill="rgba(0,212,217,0.1)" stroke="var(--accent)" stroke-width="1.5"/>
+            <line x1="108" y1="128" x2="132" y2="128" stroke="var(--accent)" stroke-width="1"/>
+            <line x1="108" y1="134" x2="124" y2="134" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+            <!-- pulse rings -->
+            <circle cx="120" cy="80" r="20" fill="none" stroke="var(--accent)" stroke-width="1" class="pulse pulse--1"/>
+            <circle cx="120" cy="80" r="20" fill="none" stroke="var(--accent)" stroke-width="1" class="pulse pulse--2"/>
+            <circle cx="120" cy="80" r="20" fill="none" stroke="var(--accent)" stroke-width="1" class="pulse pulse--3"/>
+            <!-- ground line -->
+            <line x1="40" y1="226" x2="200" y2="226" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="4 4"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CREDENTIALS ============ -->
+  <section class="credentials" id="credentials">
+    <div class="section__head">
+      <span class="section__tag">04 — Credenciales</span>
+      <h2 class="section__title">
+        Experiencia <em>respaldada.</em><br />
+        Operaciones trazables.
+      </h2>
+    </div>
+
+    <p class="credentials__lede">
+      Contamos con autorización de la <strong>Dirección General Marítima (DIMAR)</strong>
+      para el desarrollo de servicios marítimos. Nuestro personal posee certificaciones
+      internacionales emitidas por organismos reconocidos, garantizando el cumplimiento
+      de los más altos estándares.
+    </p>
+
+    <div class="credentials__grid">
+      <div class="credential">
+        <div class="credential__seal">
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M40 22 L46 36 L60 38 L50 48 L52 62 L40 56 L28 62 L30 48 L20 38 L34 36 Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </div>
+        <h4>DIMAR</h4>
+        <p>Autorización vigente para servicios marítimos en territorio colombiano.</p>
+      </div>
+
+      <div class="credential">
+        <div class="credential__seal">
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            <rect x="22" y="22" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" transform="rotate(45 40 40)"/>
+            <text x="40" y="46" text-anchor="middle" fill="currentColor" font-family="Manrope" font-size="11" font-weight="700">ISO</text>
+          </svg>
+        </div>
+        <h4>ISO</h4>
+        <p>Procedimientos alineados con normas internacionales de calidad y seguridad.</p>
+      </div>
+
+      <div class="credential">
+        <div class="credential__seal">
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            <circle cx="40" cy="40" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M28 40 Q34 32 40 40 T52 40" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M28 46 Q34 38 40 46 T52 46" stroke="currentColor" stroke-width="2" fill="none" opacity="0.6"/>
+          </svg>
+        </div>
+        <h4>WMO</h4>
+        <p>Equipamiento meteorológico bajo estándares de la Organización Meteorológica Mundial.</p>
+      </div>
+
+      <div class="credential">
+        <div class="credential__seal">
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            <path d="M40 18 L52 28 V46 Q52 56 40 62 Q28 56 28 46 V28 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M34 40 L38 44 L46 36" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h4>HSEQ</h4>
+        <p>Cultura de seguridad operacional integrada en cada fase del proyecto.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__info">
+        <span class="section__tag">05 — Contacto</span>
+        <h2 class="section__title">
+          Cuéntanos qué<br />
+          necesitas <em>resolver.</em>
+        </h2>
+        <p class="contact__lede">
+          Su éxito en el sector es nuestra prioridad. Contáctenos para asesoría
+          y soluciones adaptadas a sus necesidades marítimas.
+        </p>
+
+        <ul class="contact__details">
+          <li>
+            <span class="contact__label">Localización</span>
+            <span class="contact__value">Santa Marta — Cartagena<br/>Colombia</span>
+          </li>
+          <li>
+            <span class="contact__label">Teléfono</span>
+            <a class="contact__value" href="tel:+573054002131">+57 (305) 400‑2131</a>
+          </li>
+          <li>
+            <span class="contact__label">Correo electrónico</span>
+            <a class="contact__value" href="mailto:contacto@encosermaritime.com">contacto@encosermaritime.com</a>
+          </li>
+          <li>
+            <span class="contact__label">Horario</span>
+            <span class="contact__value">Lun – Vie · 08:00 – 18:00 COT<br/>Operaciones offshore · 24/7</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <h3 class="contact__form-title">Formulario rápido</h3>
+
+        <div class="field">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name" placeholder="¿Cómo te llamas?" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Correo</label>
+            <input type="email" id="email" name="email" placeholder="tu@empresa.com" required />
+          </div>
+          <div class="field">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" name="phone" placeholder="+57 ..." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="service">Servicio de interés</label>
+          <select id="service" name="service">
+            <option value="">Selecciona uno...</option>
+            <option>Buceo profesional e industrial</option>
+            <option>Ciencias y tecnologías marinas</option>
+            <option>Consultoría y proyectos marítimos</option>
+            <option>Señalización marítima</option>
+            <option>Equipos y suministros náuticos</option>
+            <option>Capacitación</option>
+            <option>BARANI Design — estaciones meteorológicas</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" placeholder="Cuéntanos brevemente el proyecto..." required></textarea>
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" required />
+          <span>He leído y acepto la política de privacidad.</span>
+        </label>
+
+        <button type="submit" class="btn btn--primary btn--full">
+          Enviar mensaje
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="nav__brand">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <path d="M4 18 Q10 12 16 18 T28 18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M4 22 Q10 16 16 22 T28 22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+          </svg>
+          <span>
+            <strong>ENCOSER</strong>
+            <em>Maritime Solutions</em>
+          </span>
+        </a>
+        <p>
+          Su aliado de confianza para soluciones del gremio marítimo
+          en Colombia y la región Caribe.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#partners">Aliados</a></li>
+          <li><a href="#credentials">Credenciales</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#services">Buceo profesional</a></li>
+          <li><a href="#services">Ciencias marinas</a></li>
+          <li><a href="#services">Consultoría</a></li>
+          <li><a href="#services">Señalización</a></li>
+          <li><a href="#services">Equipos náuticos</a></li>
+          <li><a href="#services">Capacitación</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h5>Contacto</h5>
+        <ul>
+          <li>Santa Marta — Cartagena, Colombia</li>
+          <li><a href="tel:+573054002131">+57 (305) 400‑2131</a></li>
+          <li><a href="mailto:contacto@encosermaritime.com">contacto@encosermaritime.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> ENCOSER Maritime Solutions. Todos los derechos reservados.</span>
+      <div class="footer__legal">
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
